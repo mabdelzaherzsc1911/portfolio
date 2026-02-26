@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f5f5f5;
+  color: #222;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+a {
+  text-decoration: none;
+  color: #1d4ed8; /* أزرق احترافي */
+}
+
+a:hover {
+  color: #2563eb;
+}
+
+.button {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  padding: 6px 14px; 
+  border-radius: 6px; 
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+   color: rgb(122, 122, 122);
+}
+
+.card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+}
+
+nav {
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 16px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  margin-right: 24px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+footer {
+  background-color: #111827;
+  color: #f9fafb;
+  text-align: center;
+  padding: 32px 0;
+}
+
+.dark-mode {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+.dark-mode nav {
+  background-color: #1f2937;
+}
+
+.dark-mode .card {
+  background-color: #1f2937;
+  color: #f9fafb;
+}
+
+.dark-mode a {
+  color: #1b3c71;
+}
+
+.dark-mode .button {
+  background: linear-gradient(135deg, #2563eb, #577fed);
+}
